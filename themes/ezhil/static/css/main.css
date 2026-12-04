@@ -383,6 +383,16 @@ code {
     gap: 10px;
 }
 
+/* NeatStats updoot: square when empty, widens only to fit a count.
+   Doubled class outranks the rules updoot.js injects. */
+.post-updoot .updoot.updoot {
+    box-sizing: border-box;
+    justify-content: center;
+    min-width: 1.7em;
+    height: 1.7em;
+    padding: 0 0.25em;
+}
+
 .page-title {
     margin-bottom: 0;
 }
