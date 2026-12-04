@@ -38,6 +38,12 @@
 				{{ end }}
 				{{ end }}
 			</div>
+			{{ if ne .Type "page" }}
+			<div class="post-updoot" data-pagefind-ignore>
+				<script src="https://neatstats.net/updoot.js" defer></script>
+				<span class="updoot" data-emoji="⭐"></span>
+			</div>
+			{{ end }}
 			{{- $.Scratch.Set "isDisqus" true -}}
 
 			<!-- Disable if content type is excluded in config -->
