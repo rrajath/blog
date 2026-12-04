@@ -383,6 +383,10 @@ code {
     gap: 10px;
 }
 
+.post-updoot {
+    margin-top: 20px;
+}
+
 /* NeatStats updoot: square when empty, widens only to fit a count.
    Doubled class outranks the rules updoot.js injects. */
 .post-updoot .updoot.updoot {
