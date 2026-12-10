@@ -91,7 +91,7 @@ weight = 4
 
 [[menu.main]]
 name = "Now"
-url = "/now"
+url = "https://rrajath.omg.lol/now"
 weight = 5
 
 # Social media links which shows up on site header.
